@@ -1,5 +1,5 @@
 
-A **production-ready, real-time privacy filter** for Tiktok livestreams and across other platforms. PrivaStream detects and blurs personally identifiable information (PII) across **video** (faces, license plates, text) and **audio** (spoken PII), with temporal stabilization and scalable architecture.
+A **production-ready, real-time privacy filter** for Tiktok livestreams and across other platforms. SafeStream detects and blurs personally identifiable information (PII) across **video** (faces, license plates, text) and **audio** (spoken PII), with temporal stabilization and scalable architecture.
 
 ## ✨ Key Features
 
@@ -177,26 +177,4 @@ socket.on("streaming_started", { roomId });
 | Low FPS           | Use GPU acceleration, reduce resolution |
 | Import errors     | Run `pip install -e .` in project root  |
 
-### **Debug Mode**
 
-```bash
-# Enable verbose logging
-privastream video input.mp4 output.mp4 --debug --log-level DEBUG
-
-# Save debug frames
-privastream video input.mp4 output.mp4 --save-debug-frames
-```
-
-### **Performance Monitoring**
-
-```bash
-# System benchmark
-python -m privastream.tools.benchmark --duration 60
-
-# Model performance tests
-python -m privastream.tests.test_models
-```
-
-_Protecting Privacy in Real Time, One Frame at a Time_
-
-**🔗 [View our submission on Devpost](https://devpost.com/software/live-privacy-shield)**
